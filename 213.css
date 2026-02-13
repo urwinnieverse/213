@@ -1,0 +1,152 @@
+/* BODY */
+
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #FFF7CD;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* GRID CONTAINER */
+
+.parent {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+
+}
+
+/* CENTER CLOUD */
+
+#center {
+    grid-column: 2 / span 3;
+    grid-row: 2 / span 3;
+
+    background: url(cloud.png) no-repeat center;
+    background-size: contain;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#center h1 {
+    margin: 0;
+    font-family: "Cherry Bomb One";
+    font-size: 90px;
+    color: #FFF7CD;
+    -webkit-text-stroke: 1px #F39EB6; 
+}
+
+#center p {
+    margin: 10px 0 0;
+    font-size: 25px;
+    font-family: "Delius";
+    margin-bottom: 10px;
+    color: #F39EB6;
+}
+
+/* HEARTS */
+
+.hearts {
+    position: relative;
+    width: 100px;
+    justify-self: center;
+    align-self: center;
+    cursor: pointer;
+}
+
+.hearts img {
+    width: 100%;
+    position: absolute;
+    transition: opacity 0.4s ease;
+}
+
+/* Hover swap */
+
+.heartopened {
+    opacity: 0;
+}
+
+.hearts:hover .heartopened {
+    opacity: 1;
+}
+
+.hearts:hover .heartclosed {
+    opacity: 0;
+}
+
+/* GRID POSITIONS FROM GENERATOR */
+
+.div4 { grid-column: 2; grid-row: 1;
+   margin-bottom: 20%; }
+.div5 { grid-column: 4; grid-row: 1; 
+   margin-bottom: 20%;}
+.div6 { grid-column: 4; grid-row: 5;
+   margin-bottom: 40%;
+}
+.div7 { grid-column: 2; grid-row: 5;
+   margin-bottom: 40%;
+   }
+
+.div8 { grid-column: 1; grid-row: 2;  margin-left: 50%; }
+.div9 { grid-column: 1; grid-row: 3;  margin-right: 20%;  }
+.div10 { grid-column: 1; grid-row: 4;  margin-left: 50%;  }
+
+.div11 { grid-column: 5; grid-row: 2; margin-right: 50%; }
+.div12 { grid-column: 5; grid-row: 3; margin-left: 20%; }
+.div13 { grid-column: 5; grid-row: 4; margin-right: 50%; }
+
+.div14 { grid-column: 2; grid-row: 6; }
+.div15 { grid-column: 4; grid-row: 6; }
+.div16 { grid-column: 5; grid-row: 6; }
+
+
+/*pop ups*/
+
+.popup {
+    display: none; /* Initially hidden */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* Pop-up content */
+.popup-content {
+    background: white;
+    border: 2px pink solid;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    height: 150px;
+    position: relative;
+    z-index: 1000;
+}
+p{
+ text-wrap: wrap; 
+}
+
+/* Close button */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
